@@ -1,0 +1,5 @@
+{
+  "name": "DevTrack Pro",
+  "description": "A comprehensive, spreadsheet-like feature development status tracker with local storage persistence, JSON import/export, and AI-powered project analysis.",
+  "requestFramePermissions": []
+}
